@@ -4,15 +4,15 @@
     "target_path": "hardware/oplus"
   },
   {
-    "repository": "android_kernel_oneplus_sm8750",
+    "repository": "kernel_oneplus_sm8750",
     "target_path": "kernel/oneplus/sm8750"
   },
   {
-    "repository": "android_kernel_oneplus_sm8750-devicetrees",
+    "repository": "kernel_oneplus_sm8750-devicetrees",
     "target_path": "kernel/oneplus/sm8750-devicetrees"
   },
   {
-    "repository": "android_kernel_oneplus_sm8750-modules",
+    "repository": "kernel_oneplus_sm8750-modules",
     "target_path": "kernel/oneplus/sm8750-modules"
   }
 ]
